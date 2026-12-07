@@ -31,7 +31,11 @@ Real-time audio-reactive lighting synchronization for **TP-Link Tapo L530E** sma
 
 ## Configuration
 
-Create a `.env` file in the project root (ignored by Git via `.gitignore`) or set these as environment variables:
+Copy [`.env.example`](./.env.example) to `.env` in the project root (ignored by Git via `.gitignore`) and fill in your values, or set them as environment variables:
+
+```bash
+cp .env.example .env
+```
 
 ```env
 TAPO_EMAIL=your-email@example.com
